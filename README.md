@@ -6,6 +6,8 @@ Version **1.0.0** · Author **Predrag Krstić**
 
 A React + TypeScript component for browsing and selecting nodes in a hierarchy. Supports single and multiple selection, local search, native HTML forms, per-node disabling, and lazy loading over HTTP. Uses React and scoped CSS; no Tailwind, icon library, or application aliases are required.
 
+![Tree component with search, expanded branches, and multiple selection](tree-component-preview.jpg)
+
 This repository includes the component and a runnable example gallery. The library build is configured, but it is **not published yet**. The final package name and npm account are still needed. Imports below use the local component entry point; use the package name for npm installations.
 
 ## Installation
